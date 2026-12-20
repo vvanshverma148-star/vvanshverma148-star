@@ -1,114 +1,26 @@
-<div align="center">
-
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · vvanshverma148-star</sub></p>
-<h1>Vansh Verma</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Building useful software and sharing the work in public.</p>
-<p><strong>● Building and sharing work in public</strong></p>
-
-<p><a href="https://github.com/vvanshverma148-star">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/277846918?u=ce094054dd6ded34efce7fa371d91efcb90767e6&amp;v=4" width="180" alt="Vansh Verma GitHub avatar" />
-</td>
-</tr>
-</table>
-</div>
-
-<h2>What teams can evaluate quickly</h2>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · TypeScript · HTML · JavaScript</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>3 repositories · 0 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>33 contributions · 10 active days</p></td>
-</tr>
-</table>
-
-<p><sub>Building useful software and sharing the work in public.</sub></p>
-
-<h2>Proof at a glance</h2>
-
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>3</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>33</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>1</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
-
 <p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=vvanshverma148-star"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=vvanshverma148-star&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F277846918%3Fu%3Dce094054dd6ded34efce7fa371d91efcb90767e6%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=vvanshverma148-star&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F277846918%3Fu%3Dce094054dd6ded34efce7fa371d91efcb90767e6%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Vansh Verma GitHub proof metrics" />
-</picture></a>
+  <img src="https://www.gitskins.com/api/section/hero?username=vvanshverma148-star&amp;theme=neon&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F277846918%3Fu%3Dce094054dd6ded34efce7fa371d91efcb90767e6%26v%3D4" alt="Vansh Verma’s GitHub profile banner" />
 </p>
 
-<h2>Selected work</h2>
+<h1 align="center">Vansh Verma</h1>
+<p align="center"><strong>Computer Science student at JIIT · Class of 2028</strong><br />Learning software engineering by building and testing projects.</p>
+<p align="center"><a href="https://www.linkedin.com/in/vansh-verma-48a528376">LinkedIn</a> · <a href="https://github.com/vvanshverma148-star?tab=repositories">Repositories</a></p>
 
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=vvanshverma148-star&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F277846918%3Fu%3Dce094054dd6ded34efce7fa371d91efcb90767e6%26v%3D4&repos=vvanshverma148-star%2FMedi-Evidence-AI%2Cvvanshverma148-star%2Fvvanshverma148-star%2Cvvanshverma148-star%2FBudget-mitra&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=vvanshverma148-star&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F277846918%3Fu%3Dce094054dd6ded34efce7fa371d91efcb90767e6%26v%3D4&repos=vvanshverma148-star%2FMedi-Evidence-AI%2Cvvanshverma148-star%2Fvvanshverma148-star%2Cvvanshverma148-star%2FBudget-mitra&v=recruiter-projects-1&mode=dark" width="100%" alt="Vansh Verma selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/vvanshverma148-star/Medi-Evidence-AI">Medi-Evidence-AI</a></h3>
-<p>MediEvidence AI is a RAG-based medical research assistant that provides citation-backed answers using PubMed, uploaded research PDFs, openFDA drug lab</p>
-<p><sub>TypeScript · ⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/vvanshverma148-star/Medi-Evidence-AI">Read the repository →</a></p>
-</td>
-</tr>
-</table>
+## Selected projects
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/vvanshverma148-star/vvanshverma148-star">vvanshverma148-star</a></h3><p>A selected public project.</p><p><sub>JavaScript · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/vvanshverma148-star/Budget-mitra">Budget-mitra</a></h3><p>A selected public project.</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
-</tr>
-</table>
+| Project | What it does |
+| :-- | :-- |
+| [**Budget Mitra**](https://github.com/vvanshverma148-star/Budget-mitra) | Compares products across retailers in one search and uses text matching to connect listings for the same item. Built at JIIT’s KRAKEN hackathon. |
+| [**MediEvidence AI**](https://github.com/vvanshverma148-star/Medi-Evidence-AI) | Helps readers explore research papers through answers with citations they can check. Built as an IBM SkillsBuild capstone. |
 
-<h2>Technical toolkit</h2>
+## Tools I’ve used in projects
+
+**Web:** TypeScript, React, Node.js &nbsp;·&nbsp; **Data and search:** Python, MySQL, text matching
+
+## GitHub activity
 
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=vvanshverma148-star&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F277846918%3Fu%3Dce094054dd6ded34efce7fa371d91efcb90767e6%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=vvanshverma148-star&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F277846918%3Fu%3Dce094054dd6ded34efce7fa371d91efcb90767e6%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Vansh Verma technology stack" />
-</picture>
+  <img src="https://www.gitskins.com/api/section/heatmap?username=vvanshverma148-star&amp;theme=neon" alt="Vansh Verma’s GitHub contribution activity" />
 </p>
 
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>65% of public code</sub></td>
-<td width="20%" align="center"><strong>HTML</strong><br /><sub>20% of public code</sub></td>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>9% of public code</sub></td>
-<td width="20%" align="center"><strong>Python</strong><br /><sub>4% of public code</sub></td>
-<td width="20%" align="center"><strong>CSS</strong><br /><sub>2% of public code</sub></td>
-</tr>
-</table>
-
-<h2>Consistency signal</h2>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=vvanshverma148-star&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F277846918%3Fu%3Dce094054dd6ded34efce7fa371d91efcb90767e6%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=vvanshverma148-star&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F277846918%3Fu%3Dce094054dd6ded34efce7fa371d91efcb90767e6%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Vansh Verma contribution activity" />
-</picture>
-</p>
-
-<hr />
-
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/vvanshverma148-star">GitHub</a></td>
-</tr>
-</table>
-
-<p align="center"><sub>Vansh Verma · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=vvanshverma148-star">GitSkins</a></sub></p>
+<p align="center"><sub>Adapted from <a href="https://www.gitskins.com/readme-generator">GitSkins’ Everything Hub</a>.</sub></p>
