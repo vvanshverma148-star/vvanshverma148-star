@@ -1,8 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,50:0891b2,100:0d1117&amp;height=90&amp;section=header" width="100%" alt="" />
+![Vansh Verma engineering portfolio: midnight-blue blueprint with a project diagram](./portfolio-blueprint.svg)
 
 # Vansh Verma
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=17&amp;duration=3200&amp;pause=1300&amp;color=0E7490&amp;width=500&amp;height=32&amp;lines=Full-stack+apps;Python+data+pipelines;Open-source+contributions" alt="Full-stack apps, Python data pipelines, and open-source contributions" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=17&amp;duration=3200&amp;pause=1400&amp;color=7566D8&amp;width=470&amp;height=30&amp;lines=Full-stack+apps;Python+data+pipelines;Search+%26+matching" alt="Full-stack apps, Python data pipelines, and search and matching" />
 
 **Computer Science @ JIIT · Class of 2028**  
 I build full-stack applications and Python data pipelines, with a particular interest in search, matching, and developer tools.
@@ -11,7 +11,9 @@ I build full-stack applications and Python data pipelines, with a particular int
 
 ---
 
-## Selected work
+[01 Work](#01-selected-work) · [02 Stack](#02-engineering-stack) · [03 Next](#03-next-chapter)
+
+## 01. Selected work
 
 ### [Budget Mitra](https://github.com/vvanshverma148-star/Budget-mitra) · Full-stack search
 Compare listings from Amazon, Flipkart, Myntra, and Croma in one place. We used text matching to connect listings for the same product across stores.  
@@ -27,10 +29,14 @@ Our team built a Python pipeline to match messy business records across countrie
 
 ---
 
-## What I work with
+## 02. Engineering stack
 
 **Languages:** Python, TypeScript/JavaScript, C++, Java, SQL  
 **Web:** React, Node.js, Express, MySQL  
 **Data:** Polars, scikit-learn, and text matching
+
+---
+
+## 03. Next chapter
 
 I’m looking to contribute to open-source projects in Python and TypeScript, starting with reproducible bug reports, regression tests, and focused fixes.
