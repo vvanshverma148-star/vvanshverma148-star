@@ -1,42 +1,114 @@
-![Vansh Verma engineering portfolio: midnight-blue blueprint with a project diagram](./portfolio-blueprint.svg)
+<div align="center">
 
-# Vansh Verma
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · vvanshverma148-star</sub></p>
+<h1>Vansh Verma</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>Building useful software and sharing the work in public.</p>
+<p><strong>● Building and sharing work in public</strong></p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=17&amp;duration=3200&amp;pause=1400&amp;color=7566D8&amp;width=470&amp;height=30&amp;lines=Full-stack+apps;Python+data+pipelines;Search+%26+matching" alt="Full-stack apps, Python data pipelines, and search and matching" />
+<p><a href="https://github.com/vvanshverma148-star">GitHub</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/277846918?u=ce094054dd6ded34efce7fa371d91efcb90767e6&amp;v=4" width="180" alt="Vansh Verma GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
 
-**Computer Science @ JIIT · Class of 2028**  
-I build full-stack applications and Python data pipelines, with a particular interest in search, matching, and developer tools.
+<h2>What teams can evaluate quickly</h2>
 
-[LinkedIn](https://www.linkedin.com/in/vansh-verma-48a528376) · [Repositories](https://github.com/vvanshverma148-star?tab=repositories)
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · TypeScript · HTML · JavaScript</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>3 repositories · 0 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>33 contributions · 10 active days</p></td>
+</tr>
+</table>
 
----
+<p><sub>Building useful software and sharing the work in public.</sub></p>
 
-[01 Work](#01-selected-work) · [02 Stack](#02-engineering-stack) · [03 Next](#03-next-chapter)
+<h2>Proof at a glance</h2>
 
-## 01. Selected work
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>3</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>33</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>1</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
-### [Budget Mitra](https://github.com/vvanshverma148-star/Budget-mitra) · Full-stack search
-Compare listings from Amazon, Flipkart, Myntra, and Croma in one place. We used text matching to connect listings for the same product across stores.  
-**Stack:** React · Node.js · Express · MySQL · Python
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=vvanshverma148-star"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=vvanshverma148-star&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F277846918%3Fu%3Dce094054dd6ded34efce7fa371d91efcb90767e6%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=vvanshverma148-star&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F277846918%3Fu%3Dce094054dd6ded34efce7fa371d91efcb90767e6%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Vansh Verma GitHub proof metrics" />
+</picture></a>
+</p>
 
-### [MediEvidence AI](https://github.com/vvanshverma148-star/Medi-Evidence-AI) · Retrieval & citations
-An IBM SkillsBuild capstone that answers questions about research documents with passage-level citations, so readers can check the original evidence.  
-**Stack:** Python · RAG · Gemini API
+<h2>Selected work</h2>
 
-### Business Entity Resolution · Amazon ML Challenge
-Our team built a Python pipeline to match messy business records across countries. I worked on blocking: narrowing the candidate pool before scoring record pairs.  
-**Stack:** Python · Polars · RapidFuzz · scikit-learn
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=vvanshverma148-star&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F277846918%3Fu%3Dce094054dd6ded34efce7fa371d91efcb90767e6%26v%3D4&repos=vvanshverma148-star%2FMedi-Evidence-AI%2Cvvanshverma148-star%2Fvvanshverma148-star%2Cvvanshverma148-star%2FBudget-mitra&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=vvanshverma148-star&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F277846918%3Fu%3Dce094054dd6ded34efce7fa371d91efcb90767e6%26v%3D4&repos=vvanshverma148-star%2FMedi-Evidence-AI%2Cvvanshverma148-star%2Fvvanshverma148-star%2Cvvanshverma148-star%2FBudget-mitra&v=recruiter-projects-1&mode=dark" width="100%" alt="Vansh Verma selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/vvanshverma148-star/Medi-Evidence-AI">Medi-Evidence-AI</a></h3>
+<p>MediEvidence AI is a RAG-based medical research assistant that provides citation-backed answers using PubMed, uploaded research PDFs, openFDA drug lab</p>
+<p><sub>TypeScript · ⭐ 0 · 🍴 0</sub></p>
+<p><a href="https://github.com/vvanshverma148-star/Medi-Evidence-AI">Read the repository →</a></p>
+</td>
+</tr>
+</table>
 
----
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/vvanshverma148-star/vvanshverma148-star">vvanshverma148-star</a></h3><p>A selected public project.</p><p><sub>JavaScript · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/vvanshverma148-star/Budget-mitra">Budget-mitra</a></h3><p>A selected public project.</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
+</tr>
+</table>
 
-## 02. Engineering stack
+<h2>Technical toolkit</h2>
 
-**Languages:** Python, TypeScript/JavaScript, C++, Java, SQL  
-**Web:** React, Node.js, Express, MySQL  
-**Data:** Polars, scikit-learn, and text matching
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=vvanshverma148-star&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F277846918%3Fu%3Dce094054dd6ded34efce7fa371d91efcb90767e6%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=vvanshverma148-star&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F277846918%3Fu%3Dce094054dd6ded34efce7fa371d91efcb90767e6%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Vansh Verma technology stack" />
+</picture>
+</p>
 
----
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>65% of public code</sub></td>
+<td width="20%" align="center"><strong>HTML</strong><br /><sub>20% of public code</sub></td>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>9% of public code</sub></td>
+<td width="20%" align="center"><strong>Python</strong><br /><sub>4% of public code</sub></td>
+<td width="20%" align="center"><strong>CSS</strong><br /><sub>2% of public code</sub></td>
+</tr>
+</table>
 
-## 03. Next chapter
+<h2>Consistency signal</h2>
 
-I’m looking to contribute to open-source projects in Python and TypeScript, starting with reproducible bug reports, regression tests, and focused fixes.
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=vvanshverma148-star&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F277846918%3Fu%3Dce094054dd6ded34efce7fa371d91efcb90767e6%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=vvanshverma148-star&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F277846918%3Fu%3Dce094054dd6ded34efce7fa371d91efcb90767e6%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Vansh Verma contribution activity" />
+</picture>
+</p>
+
+<hr />
+
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/vvanshverma148-star">GitHub</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>Vansh Verma · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=vvanshverma148-star">GitSkins</a></sub></p>
