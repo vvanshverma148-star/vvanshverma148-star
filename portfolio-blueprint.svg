@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 218" role="img" aria-labelledby="title desc">
+<title id="title">Vansh Verma — Engineering portfolio</title><desc id="desc">A midnight-blue blueprint with an engineering title block and a project diagram.</desc>
+<defs><pattern id="minor" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#27375a"/></pattern><pattern id="major" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="#435684"/></pattern><linearGradient id="ground"><stop stop-color="#0b1429"/><stop offset="1" stop-color="#151d39"/></linearGradient></defs>
+<rect x="1" y="1" width="958" height="216" rx="15" fill="url(#ground)" stroke="#536a9b"/><rect x="14" y="14" width="932" height="190" rx="6" fill="url(#minor)"/><rect x="14" y="14" width="932" height="190" rx="6" fill="url(#major)" opacity=".46"/>
+<path d="M26 52V26h26m856 0h26v26M26 166v26h26m856 0h26v-26" fill="none" stroke="#84a5f7" stroke-width="2"/>
+<rect x="43" y="40" width="493" height="137" rx="7" fill="#0d172d" stroke="#405787"/>
+<text x="60" y="65" fill="#f7c679" font-family="monospace" font-size="12" letter-spacing="2">PORTFOLIO / SHEET 01</text>
+<text x="60" y="113" fill="#eef3ff" font-family="Arial,sans-serif" font-size="47" font-weight="700">Vansh Verma</text>
+<text x="62" y="143" fill="#b5c9f7" font-family="Arial,sans-serif" font-size="17">Full-stack apps · Python data pipelines</text>
+<text x="62" y="164" fill="#a8b9db" font-family="monospace" font-size="11">COMPUTER SCIENCE @ JIIT / CLASS OF 2028</text>
+<g stroke="#7e9deb" stroke-width="1.5" fill="none"><path d="M621 108h70m52 0h98M717 82V53m0 81v30"/><circle cx="717" cy="108" r="26" stroke-dasharray="4 4"/><circle cx="717" cy="108" r="17"/></g>
+<g fill="#f7c679"><circle cx="717" cy="108" r="5"/><circle cx="621" cy="108" r="4"/><circle cx="841" cy="108" r="4"/><circle cx="717" cy="53" r="4"/><circle cx="717" cy="164" r="4"/></g>
+<g fill="#d3dfff" font-family="monospace" font-size="11" letter-spacing="1"><text x="594" y="93">BUILD</text><text x="818" y="93">MATCH</text><text x="731" y="57">SEARCH</text><text x="731" y="168">DOCUMENT</text></g>
+<path d="M556 182h344" stroke="#526893" stroke-width="1"/><text x="556" y="197" fill="#a8b9db" font-family="monospace" font-size="10" letter-spacing="1.5">SELECTED WORK / ENGINEERING NOTES / NEXT</text>
+</svg>
